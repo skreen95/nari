@@ -1,0 +1,141 @@
+
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/
+guiatv_sincolor.xml.gz,
+https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiaiptv.xml,
+https://raw.githubusercontent.com/eldepor/epg/main/EPGTOTAL.xml"
+#EXTINF:-1 tvg-logo="" tvg-id="" group-title="DAZN Linear", Eurosport 1
+#KODIPROP: inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=0rg.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=c1adb174873559d9c3641d200f29ad1: 6dbc885
+222db0ec39f969ff9f70af4a6
+#KODIPROP: inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGc10iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLwxpbmVhci0yMTMiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50IlOsImNvIjp0cnV
+ILCJpcCI6ZmFsc2UsImludHNpZyI6Im5rdi0tSEpSa2g3blppeUdIdS05dONSTmhXdjVyRTFwV2FMWXB3OU
+93aZA1LCJpYXQ10JE3MZ95NDc1MTEsImV4cCI6MTcz0TAzMZkxMXO.nMovhCkJg2Q9RJCbI_c13k89Urs0F
+hTqnzbRKORX-XU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64;
+x64)
+Applewebkit/537.36 (KHTML, Like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-213/stream.mpd?p=web
+#EXTINF: -1 tvg-logo="" tvg-id="'" group-title="DAZN Linear", Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2318d90a05375833a1168f315dd18b07:8081540
+91db21ad932fbbc3bce646c0e
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGci0iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIVZGFz
+aС9kYXрuLWхpbmVhci0yMТQiХSwiZХhjIjpbХSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnV
+lLCJpcCI6ZmFsc2UsImludНNpZуI6Im5rdi0tSEрSa2gЗblppeUdIdS05d0NSTmhХdjVyRTFwV2FMWХВ30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTEsImV4cCI6MTcz0TAzMzkxMXO.eqEhZs©D2x2qms8H-
+z40mQ0tN3_J1AJ2Pjbk-0jgPQ4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebkit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-214/stream.mpd?p=web
+#EXTINF:-1 tvg-logo="'" tvg-id="'" group-title="DAZN Linear", DAZN LALIGA
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive. license_key=b920a58b15d65ab9a2731685c747138: ec59ac0
+8a32fcec4f8c075ca221ce22a
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGc10iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLWxpbmVhci0yMjQiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnV
+lLCJpcCI6ZmFsс2UsImLudНNpZуI6Im5rdi0tSEрSa2gЗblppeUdIdS05d0NSTmhХd]VyRTFwV2FMWXB30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTIsImV4cCI6MTcz0TAzMzkxMn0.i87FAC_anv4LqrxyprMrrxr00UCdh
+01ybaPabxQfF60
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-224/stream.mpd?p=web
+#EXTINF:-1 tvg-logo="'" tvg-id="" group-title="DAZN Linear", DAZN F1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=703c762f6845501aa67d5260aeb33585: 62a003
+b280bc0092283558510a3f6b4
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/
+guiatv_sincolor.xml.gz,
+https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiaiptv.xml,
+https://raw.githubusercontent.com/eldepor/epg/main/EPGTOTAL.xml"
+#EXTINF:-1 tvg-logo="" tvg-id="" group-title="DAZN Linear", Eurosport 1
+#KODIPROP: inputstream.adaptive.manifest_type=mpd #KODIPROP:inputstream.adaptive.license_type=0rg.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=c1adb174873559d9c3641d200f29ad1: 6dbc885
+222db0ec39f969ff9f70af4a6
+#KODIPROP: inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGc10iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLwxpbmVhci0yMTMiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50IlOsImNvIjp0cnV
+ILCJpcCI6ZmFsc2UsImludHNpZyI6Im5rdi0tSEpSa2g3blppeUdIdS05dONSTmhXdjVyRTFwV2FMWXB3OU
+93aZA1LCJpYXQ10JE3MZ95NDc1MTEsImV4cCI6MTcz0TAzMZkxMXO.nMovhCkJg2Q9RJCbI_c13k89Urs0F
+hTqnzbRKORX-XU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64;
+x64)
+Applewebkit/537.36 (KHTML, Like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-213/stream.mpd?p=web
+#EXTINF: -1 tvg-logo="" tvg-id="'" group-title="DAZN Linear", Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2318d90a05375833a1168f315dd18b07:8081540
+91db21ad932fbbc3bce646c0e
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGci0iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIVZGFz
+aС9kYXрuLWхpbmVhci0yMТQiХSwiZХhjIjpbХSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnV
+lLCJpcCI6ZmFsc2UsImludНNpZуI6Im5rdi0tSEрSa2gЗblppeUdIdS05d0NSTmhХdjVyRTFwV2FMWХВ30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTEsImV4cCI6MTcz0TAzMzkxMXO.eqEhZs©D2x2qms8H-
+z40mQ0tN3_J1AJ2Pjbk-0jgPQ4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebkit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-214/stream.mpd?p=web
+#EXTINF:-1 tvg-logo="'" tvg-id="'" group-title="DAZN Linear", DAZN LALIGA
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive. license_key=b920a58b15d65ab9a2731685c747138: ec59ac0
+8a32fcec4f8c075ca221ce22a
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGc10iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLWxpbmVhci0yMjQiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnV
+lLCJpcCI6ZmFsс2UsImLudНNpZуI6Im5rdi0tSEрSa2gЗblppeUdIdS05d0NSTmhХd]VyRTFwV2FMWXB30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTIsImV4cCI6MTcz0TAzMzkxMn0.i87FAC_anv4LqrxyprMrrxr00UCdh
+01ybaPabxQfF60
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-224/stream.mpd?p=web
+#EXTINF:-1 tvg-logo="'" tvg-id="" group-title="DAZN Linear", DAZN F1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=703c762f6845501aa67d5260aeb33585: 62a003
+b280bc0092283558510a3f6b4
+#KODIPROP: inputstream. adaptive.stream_headers=dazn-
+token=eyJhbGci0iJIUZI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLWxpbmVhci0yMDEiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnV
+1LCJpcCI6ZmFsc2UsImludHNpZyI6Im5rdi0tSEpSa2g3blppeUdIdS05d0NSTmhXdjVyRTFwV2FMWXB30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTMsImV4cCI6MTcz0TAzMZkxM30.LHqvVdjDmnbDIR_AuWR2f_0mcs4Ah
+2CZGpUE0eWgbjo
+#EXTVLCOPT: http-user-agent=Mozilla/5.0 (Windows NT 10.0;
+Win64; x64)
+ApplewebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36 https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-201/stream.mpd?p=web
+#EXTINF: -1
+tvg-logo="" tvg-id="'" group-title="DAZN Linear", DAZN 1
+#KODIPROP: inputstream.adaptive.manifest_type=mpd
+#KODIPROP: inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=a55a7dfd59cb534992d19aa8e66e0ab9:c10a80c
+5e369338af6819bd9bd77399e
+#KODIPROP: inputstream.adaptive.stream_headers=dazn-
+token=eyJhbGci0iJIUzI1NiIsInR5cCI6IkрХVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLWxpbmVhci0yMTgiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50IlOsImNvIjp0cnV
+1LCJpcCI6ZmFsc2UsImludHNpZyI6Im5rdi0tSEpSa2g3blppeUdIdS05dONSTmhXdjVyRTFwV2FMWXB30U
+93azAiLCJpYXQiOjEЗMzg5NDc1MТMsImV4cCI6МТcz0ТAzMzkхM30.X_1сDqrltеRzPdТrН6еhQH5mnYrQ3
+E28JcvBLr4uLXc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64;
+ApplewebKit/537.36 (KHTML,
+like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-218/stream.mpd?p=web
+#EXTINF:-1 tvg-logo="" tvg-id="" group-title="DAZN Linear", DAZN 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP: inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP: inputstream.adaptive.license_key=77f46b0cecfa5d3e930b6b679899372b: 30152ef
+cbbfb69f661c8432dcb3da165
+#KODIPROP: inputstream.adaptive. stream_headers=dazn-
+token=eyJhbGc10iJIUZI1NİIsInR5cCI61kpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFz
+aC9kYXpuLWxpbmVhci0yMTkiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50IlOsImNvIjp0cnV
+1LCJpcCI6ZmFsc2UsImludHNpZyI6Im5rdi0tSEpSa2g3blppeUdIdS05dONSTmhXdjVyRTFwV2FMWXB30U
+93azAiLCJpYXQ10jE3Mzg5NDc1MTMsImV4cCI6MTcz0TAzMzkxM30.dXfb299DHXFCBhxpMXljRsp2WlFVy
+JY8q_pij1wj9Yk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64;
+Applewebkit/537.36 (KHTML,
+x64)
+like Gecko) Chrome/127.0.0.0 Safari/537.36
+https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-219/stream.mpd?p=web
+
